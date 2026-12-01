@@ -39,8 +39,8 @@ class Morris:
         else:
             self.sleepiness -= 10
 
-        self.thirst -= 1
-        self.hunger -= 1
+        self.thirst += 1
+        self.hunger += 1
 
     def eat(self):
         if self.gold < 2:
